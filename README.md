@@ -1,4 +1,4 @@
-# MediaPipe Pose Sync App
+[# MediaPipe Pose Sync App
 Complete project: Flutter client + Flask backend running MediaPipe Pose.
 ## What is included
 - Backend (Flask + MediaPipe) at `/backend`.
@@ -28,3 +28,4 @@ collection (best-effort).
 ## Important notes for the tech team
 - This repository assumes you will run the backend and app on developer
 machines.
+](https://github.com/akhil9645/smartfittech_task.git)
